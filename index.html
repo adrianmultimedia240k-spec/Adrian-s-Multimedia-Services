@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adrian's Multimedia Services</title>
+<meta name="claude:search" content="Portfolio website for Adrian's Multimedia Services, a multimedia studio offering video editing, motion graphics, 2D animation, graphic design and broadcast graphics. A dark navy page with an intro video, services, six project cards, an about section and a contact form. Looks like a modern broadcast studio site. Also called a freelance video editor portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=Lexend:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1128;--bg2:#101a3a;--line:#1f2d5c;--text:#fff;--mute:#aab4c8;--blue:#2f7bff;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.brand{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:rgba(10,17,40,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:700;font-size:18px}.brand i{color:var(--blue);font-style:normal}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;color:var(--mute);font-size:14px}
+nav ul a:hover{color:var(--text)}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:500;font-size:15px;border:1px solid var(--line);transition:.2s;cursor:pointer;font-family:inherit;color:var(--text);background:none}
+.btn.p{background:var(--blue);border-color:var(--blue)}.btn.p:hover{background:#4d90ff;transform:translateY(-2px)}
+.btn:not(.p):hover{border-color:var(--blue)}
+.hero{padding:72px 0 56px;text-align:center}
+.tag{display:inline-flex;gap:8px;align-items:center;color:var(--mute);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 0 var(--blue);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+h1{font-size:clamp(38px,7vw,76px);letter-spacing:-.03em;margin:18px auto;max-width:15ch}
+h1 span{color:var(--blue)}
+.lead{color:var(--mute);max-width:56ch;margin:0 auto 30px;font-size:18px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.frame{margin:52px auto 0;max-width:960px;border:1px solid var(--line);border-radius:18px;background:var(--bg2);padding:10px;box-shadow:0 30px 80px rgba(47,123,255,.18)}
+.bar{display:flex;justify-content:space-between;color:var(--mute);font-size:12px;letter-spacing:.1em;padding:2px 8px 10px;text-transform:uppercase}
+.bar em{font-style:normal;color:var(--text)}.bar em::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b4a;margin-right:8px}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:#000}
+.stats{display:flex;justify-content:center;gap:clamp(24px,6vw,72px);margin-top:44px;flex-wrap:wrap}
+.stats div{font-family:"Space Grotesk",sans-serif;font-size:30px;font-weight:700}.stats small{display:block;font:400 13px Inter,sans-serif;color:var(--mute)}
+section{padding:88px 0}
+.eyebrow{color:var(--blue);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:12px}
+h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.02em;margin-bottom:40px;max-width:20ch}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--bg2);padding:26px;transition:.25s}
+.card:hover{border-color:var(--blue);transform:translateY(-4px)}
+.num{font-family:"Space Grotesk",sans-serif;color:var(--blue);font-size:14px;font-weight:700}
+.card h3{font-size:21px;margin:10px 0 8px}.card p{margin:0;color:var(--mute);font-size:15px}
+.work .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;border-radius:10px;margin-bottom:18px;background:var(--bg);border:1px solid var(--line)}
+.work .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 60%;filter:grayscale(1) contrast(1.1) brightness(1.2);transition:transform .5s,filter .5s}
+.work .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#4d8dff,#1b3a9a);mix-blend-mode:multiply;transition:opacity .4s}
+.work .card:hover .thumb::after{opacity:0}.work .card:hover .thumb img{transform:scale(1.04);filter:none}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.split{display:grid;gap:48px;grid-template-columns:1.2fr 1fr;align-items:start}
+.split p{color:var(--mute);margin:0 0 16px}
+ul.chips{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+ul.chips li{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--mute);background:var(--bg)}
+form{display:grid;gap:14px}
+input,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+textarea{min-height:130px;resize:vertical}
+#ok{color:var(--mute);font-size:14px;min-height:20px;margin:0}
+.links{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.links a{border:1px solid var(--line);border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;transition:.2s;overflow-wrap:anywhere}
+.links a:hover{border-color:var(--blue);color:var(--blue)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px;text-align:center}
+.r{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.r.in{opacity:1;transform:none}
+
+.intro{position:relative;overflow:hidden;background:#050a1c}
+.intro::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.2;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:18vh;background:linear-gradient(transparent,var(--bg));z-index:1}
+.blob{position:absolute;border-radius:38%;filter:blur(54px);background:linear-gradient(135deg,#8af4ff,#1f8bff);opacity:.9;will-change:transform}
+.b1{width:46vw;height:30vw;right:-9vw;top:-7vw;animation:d1 13s ease-in-out infinite alternate}
+.b2{width:44vw;height:26vw;left:-11vw;bottom:-5vw;animation:d2 16s ease-in-out infinite alternate}
+@keyframes d1{from{transform:rotate(-14deg) scale(1)}to{transform:rotate(-4deg) translate(-7vw,5vw) scale(1.18)}}
+@keyframes d2{from{transform:rotate(-12deg) scale(1)}to{transform:rotate(-3deg) translate(7vw,-4vw) scale(1.2)}}
+.in{position:relative;z-index:2;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:7vh 24px 4vh;text-align:center}
+.lab{margin:0;font:500 clamp(12px,1.5vw,19px)/1.35 Lexend,Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;text-shadow:0 0 14px rgba(255,255,255,.7),0 0 40px rgba(120,200,255,.5)}
+.mid{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,48px)}
+.logo{position:relative;flex:none;width:clamp(150px,27vw,380px);aspect-ratio:570/385}
+.logo svg{display:block;width:100%;height:100%;overflow:visible;animation:gl 3s 3.2s ease-in-out infinite alternate}
+.sp{fill:#fff;stroke:#fff;stroke-width:9;stroke-opacity:0;stroke-dasharray:1;animation:tr 1.7s calc(.2s + var(--i)*.14s) cubic-bezier(.4,0,.2,1) both}
+@keyframes tr{0%{stroke-opacity:1;stroke-dashoffset:1;fill-opacity:0}62%{stroke-opacity:1;stroke-dashoffset:0;fill-opacity:0}100%{stroke-opacity:0;stroke-dashoffset:0;fill-opacity:1}}
+.wv{fill:#fff;transform-box:fill-box;animation:wi 1s calc(1.7s + var(--k)*.22s) cubic-bezier(.2,.8,.2,1) both,wp 2.4s calc(3.4s + var(--k)*.3s) ease-in-out infinite}
+.wv.l{transform-origin:100% 50%;--dx:90px}.wv.r{transform-origin:0% 50%;--dx:-90px}
+@keyframes wi{from{opacity:0;transform:translateX(var(--dx)) scale(.5)}to{opacity:1;transform:none}}
+@keyframes wp{0%,100%{opacity:1}45%{opacity:.2}}
+.t1,.t2{animation:tg 3s ease-in-out infinite alternate}.t1{animation-delay:2.6s}.t2{animation-delay:2.9s}
+.ttl i{display:inline-block;font-style:normal;animation:up .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.9s + var(--c)*.05s)}
+@keyframes gl{from{filter:drop-shadow(0 0 8px rgba(255,255,255,.45))}to{filter:drop-shadow(0 0 26px rgba(150,220,255,.95))}}
+.ttl{display:flex;flex-direction:column;margin:0;max-width:none;text-align:left;font:800 1em/.95 Lexend,"Space Grotesk",Inter,system-ui,sans-serif;text-transform:uppercase;white-space:nowrap;letter-spacing:-.01em}
+.t1{font-size:4.1vw;font-weight:700}.t2{font-size:12vw;margin-top:.02em}
+.lab.up{animation:up 1s .2s cubic-bezier(.2,.7,.2,1) both}
+.foot .up{animation-delay:1.4s}
+@keyframes up{from{opacity:0;transform:translateY(40px);filter:blur(12px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes tg{from{text-shadow:0 0 18px rgba(255,255,255,.55),0 0 50px rgba(90,190,255,.35)}to{text-shadow:0 0 30px rgba(255,255,255,.95),0 0 90px rgba(90,190,255,.65)}}
+.foot{display:flex;flex-direction:column;align-items:center;gap:14px}
+.cue{display:block;width:30px;height:30px;color:#fff;opacity:.85;animation:bob 1.8s 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@media(max-width:760px){.mid{flex-direction:column}.ttl{text-align:center;align-items:center}.t1{font-size:6.4vw}.t2{font-size:19vw}.logo{width:46vw}}
+@media(max-width:760px){nav ul{display:none}.split{grid-template-columns:1fr}section{padding:64px 0}.hero{padding-top:48px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<section class="intro" aria-label="Adrian's Multimedia Studio">
+<div class="blob b1"></div><div class="blob b2"></div>
+<div class="in">
+<p class="lab up">A project by<br>Adrian Duo</p>
+<div class="mid">
+<div class="logo"><svg viewBox="0 0 1710 1155" aria-hidden="true" fill-rule="evenodd"><path class="wv l" style="--k:0" pathLength="1" d="M324,602C320,598 315,589 311,582C284,524 290,453 325,401C334,388 344,376 347,376C351,376 386,408 393,417C396,422 396,422 390,431C365,469 360,515 379,555C382,563 383,566 382,568C380,574 336,605 329,605C327,605 325,604 324,602z"/><path class="wv l" style="--k:1" pathLength="1" d="M229,670C223,668 204,633 196,610C190,594 189,589 186,578C163,488 184,389 240,318C246,310 262,294 263,294C266,294 311,337 311,340C311,342 310,344 302,355C272,397 255,440 251,482C247,530 254,566 276,611C282,622 286,631 286,632C286,634 279,640 263,652C245,665 233,672 229,670z"/><path class="wv l" style="--k:2" pathLength="1" d="M129,733C114,717 89,663 77,622C70,598 67,584 63,556C60,532 59,480 62,462C62,458 64,450 64,444C67,427 72,403 75,391C76,389 78,382 80,378C97,321 129,264 168,223C178,212 178,212 190,222C206,236 227,257 227,259C227,260 225,264 222,267C213,280 196,303 185,322C177,333 161,365 157,378C156,380 154,385 153,387C140,418 132,475 134,522C137,581 149,623 182,683C191,698 191,697 177,709C160,723 139,736 134,736C133,736 131,735 129,733z"/><path class="sp" style="--i:0" pathLength="1" d="M464,1085C464,1084 466,1077 467,1070C469,1062 471,1055 472,1054C472,1052 477,1035 485,1010C487,1002 490,994 490,992C492,986 498,966 502,953C504,947 508,934 511,924C515,913 518,902 519,899C520,896 522,889 524,884C525,878 529,867 531,859C534,851 537,840 539,834C541,828 543,821 544,819C552,793 559,766 565,746C565,744 568,736 570,728C572,720 575,711 576,708C576,705 578,701 579,698C579,696 581,690 583,684C585,678 587,672 587,671C587,670 589,664 591,660C592,655 597,638 603,622C611,598 621,564 636,518C638,512 640,503 642,499C643,495 647,482 651,470C654,457 658,445 659,443C659,441 664,424 669,407C679,371 679,372 690,338C695,323 703,299 707,284C712,268 717,253 718,249C719,245 723,233 726,222C730,210 738,185 744,166C749,147 755,130 755,128C757,122 771,78 774,69C776,64 778,58 779,56C784,40 789,46 809,91C812,98 818,111 822,120C826,129 831,142 834,148C839,160 845,173 860,209C864,218 873,238 880,254C887,269 895,287 898,294C916,336 927,362 927,365C927,371 873,358 855,348C847,344 847,343 834,316C821,287 809,265 803,259C799,255 792,255 788,260C781,268 771,298 758,348C751,374 747,389 740,411C732,433 719,477 696,553C695,558 692,566 691,572C689,579 684,593 681,604C678,616 674,627 673,630C673,632 671,636 671,639C668,647 648,714 645,726C643,733 640,740 639,744C639,747 636,755 634,762C632,769 629,778 628,783C626,788 623,798 620,807C614,828 610,842 609,844C609,846 607,852 605,858C597,886 594,900 597,904C600,910 605,908 640,885C656,875 655,875 653,892C649,930 644,959 641,964C637,968 611,989 590,1004C588,1005 584,1008 582,1009C581,1010 577,1013 574,1015C571,1017 566,1021 562,1023C519,1055 469,1087 465,1087C465,1087 464,1086 464,1085z"/><path class="sp" style="--i:1" pathLength="1" d="M671,939C669,938 671,920 675,902C678,889 683,864 686,846C689,829 689,827 693,807C694,799 696,790 696,788C702,755 705,742 709,739C719,732 774,701 777,701C780,701 780,702 777,723C774,747 773,770 775,772C778,776 784,774 802,762C823,748 954,651 973,635C996,616 1003,611 1023,597C1056,576 1081,556 1091,545C1096,540 1096,540 1095,536C1094,527 1086,523 1056,513C1045,510 1035,506 1033,505C1031,505 1027,503 1024,503C1021,502 1015,500 1011,499C1008,498 1001,496 997,495C993,494 988,492 987,492C986,492 979,490 972,487C966,485 958,483 956,481C953,480 951,479 951,480C951,480 947,479 944,477C940,475 935,473 932,472C929,471 924,469 921,468C914,465 862,447 824,434C815,431 800,426 791,422C781,418 772,414 769,413C760,410 760,403 775,364C783,342 781,343 798,349C814,354 824,357 843,362C862,367 874,371 885,375C940,397 939,397 980,411C989,414 1008,421 1023,426C1038,431 1053,436 1056,438C1060,439 1069,442 1075,444C1090,449 1185,482 1206,489C1234,498 1252,505 1253,507C1253,509 1253,509 1237,523C1213,544 1196,557 1135,602C1129,607 1114,618 1102,626C1090,635 1078,644 1075,646C1072,649 1066,653 1062,656C1051,665 1046,669 1043,672C1035,678 1024,686 1023,687C1021,689 1010,697 1002,702C999,704 994,708 991,710C988,712 982,716 978,719C966,727 963,730 944,744C936,751 932,754 920,763C917,765 913,769 911,770C909,772 900,779 890,785C880,792 868,800 862,805C857,809 850,813 848,815C846,817 837,823 830,828C816,839 808,845 804,848C803,849 793,856 784,863C774,870 765,877 764,878C762,879 756,883 749,888C743,893 736,899 734,900C731,902 726,906 722,909C713,915 677,939 674,940C673,941 672,940 671,939z"/><path class="sp" style="--i:2" pathLength="1" d="M1222,1082C1196,1070 1130,1038 1102,1023C1100,1021 1088,1015 1076,1009C1063,1003 1048,995 1041,991C1034,988 1022,981 1014,977C991,965 973,955 969,951C966,949 955,926 945,904C944,902 942,896 940,892C938,888 934,880 932,876C930,871 926,862 924,858C919,845 910,825 908,820C907,817 905,813 904,811C900,804 901,800 909,794C923,783 952,765 956,765C959,766 966,781 1004,864C1020,899 1017,896 1048,912C1084,930 1094,932 1094,921C1094,917 1088,902 1080,882C1077,875 1071,863 1068,856C1065,848 1061,839 1060,835C1058,831 1052,817 1046,805C1041,793 1036,781 1035,780C1035,778 1033,773 1031,768C1011,719 1011,720 1016,715C1028,704 1063,681 1068,681C1071,681 1071,682 1114,782C1122,801 1129,818 1130,820C1131,822 1140,842 1150,866C1160,889 1168,909 1169,911C1170,913 1177,929 1184,946C1192,963 1199,979 1199,981C1214,1014 1243,1084 1243,1088C1243,1090 1240,1089 1222,1082z"/><path class="sp" style="--i:3" pathLength="1" d="M533,748C532,747 531,742 531,738C530,734 528,724 526,715C524,706 522,694 521,688C519,674 515,649 513,636C511,624 508,610 506,595C505,588 503,579 503,574C500,561 498,546 497,536C494,521 490,496 488,484C487,478 485,467 484,460C483,452 479,429 476,409C473,389 469,365 467,356C466,347 465,339 464,338C464,337 461,314 457,290C454,269 451,238 451,237C452,236 453,235 453,235C455,235 490,247 509,253C516,256 531,261 542,265C582,279 596,284 601,286C604,287 615,291 626,295C653,304 667,310 668,311C671,315 656,368 651,373C649,375 648,375 645,374C637,373 614,367 600,363C565,351 558,350 551,355C543,359 542,362 544,383C545,396 549,424 552,438C553,442 554,447 554,450C554,454 556,462 557,469C558,475 559,484 560,488C560,491 562,501 563,510C566,526 567,534 573,565C575,577 577,592 579,600C581,614 582,620 580,625C578,630 576,639 573,648C565,677 537,750 534,750C534,750 534,749 533,748z"/><path class="sp" style="--i:4" pathLength="1" d="M734,682C734,677 739,647 743,629C743,627 746,614 748,602C751,589 754,573 755,566C757,560 759,550 760,544C761,539 762,533 763,530C768,507 769,504 771,502C773,500 807,486 830,477C843,472 840,468 863,519C893,587 894,589 892,593C889,597 860,616 832,633C827,636 821,639 818,641C785,661 741,684 736,684C735,684 734,683 734,682z"/><path class="sp" style="--i:5" pathLength="1" d="M964,609C963,607 960,600 956,593C947,572 943,562 919,501C912,485 912,485 932,490C956,496 975,502 986,507C988,508 990,509 991,509C995,509 1002,522 1018,560C1022,571 1022,571 1008,584C994,597 988,601 977,607C968,612 967,612 964,609z"/><path class="wv r" style="--k:0" pathLength="1" d="M1302,790C1289,780 1285,775 1267,748C1260,737 1260,737 1266,729C1289,702 1298,682 1302,652C1304,636 1300,607 1294,588C1291,581 1291,581 1294,578C1299,573 1350,546 1355,546C1358,546 1360,550 1365,559C1382,595 1386,639 1378,681C1369,724 1344,769 1318,789C1310,795 1308,795 1302,790z"/><path class="wv r" style="--k:1" pathLength="1" d="M1388,891C1381,888 1343,840 1343,834C1343,833 1347,829 1352,824C1378,796 1388,783 1400,760C1437,691 1440,623 1410,539C1404,521 1404,520 1408,517C1417,510 1465,486 1468,486C1477,487 1499,545 1506,584C1517,654 1506,726 1476,788C1450,840 1402,897 1388,891z"/><path class="wv r" style="--k:2" pathLength="1" d="M1468,987C1458,979 1450,970 1434,946C1426,934 1425,932 1426,930C1426,929 1434,922 1442,913C1475,880 1494,856 1511,823C1543,766 1558,708 1558,642C1558,585 1551,553 1524,482C1520,471 1517,462 1517,460C1518,458 1531,450 1561,435C1583,424 1582,424 1588,434C1604,459 1621,509 1629,550C1630,556 1632,565 1633,569C1633,573 1634,578 1634,581C1634,583 1634,586 1635,588C1639,607 1638,680 1633,706C1632,709 1631,719 1629,729C1627,739 1625,749 1624,751C1624,753 1623,758 1622,760C1620,768 1612,793 1607,807C1590,852 1569,889 1537,931C1532,937 1528,944 1526,945C1521,954 1497,976 1487,983C1475,991 1473,991 1468,987z"/></svg></div>
+<h2 class="ttl" aria-label="Adrian's Multimedia Studio"><span class="t1" aria-hidden="true"><i style="--c:0">A</i><i style="--c:1">d</i><i style="--c:2">r</i><i style="--c:3">i</i><i style="--c:4">a</i><i style="--c:5">n</i><i style="--c:6">'</i><i style="--c:7">s</i><i style="--c:8">&nbsp;</i><i style="--c:9">M</i><i style="--c:10">u</i><i style="--c:11">l</i><i style="--c:12">t</i><i style="--c:13">i</i><i style="--c:14">m</i><i style="--c:15">e</i><i style="--c:16">d</i><i style="--c:17">i</i><i style="--c:18">a</i></span><span class="t2" aria-hidden="true"><i style="--c:10">S</i><i style="--c:11">t</i><i style="--c:12">u</i><i style="--c:13">d</i><i style="--c:14">i</i><i style="--c:15">o</i></span></h2>
+</div>
+<div class="foot"><p class="lab up">Online<br>Portfolio</p>
+<a class="cue" href="#top" aria-label="Scroll to portfolio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a></div>
+</div></section>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top">Adrian's <i>Multimedia</i> Services</a>
+<ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn p" href="#contact">Get a quote</a>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div class="tag"><b></b>Multimedia studio</div>
+<h1>Ideas turned into <span>compelling visuals.</span></h1>
+<p class="lead">Video editing, motion graphics, animation and broadcast graphics for brands, schools and creators who want to stand out online.</p>
+<div class="cta"><a class="btn p" href="#contact">Start a project</a><a class="btn" href="#work">See my work</a></div>
+<div class="frame">
+<div class="bar"><em>Intro reel</em><span>Adrian's Multimedia Services</span></div>
+<video controls playsinline preload="metadata" poster="poster.jpg"><source src="intro.mp4" type="video/mp4">Your browser can’t play this video.</video>
+</div>
+<div class="stats"><div>2+<small>years of experience</small></div><div>5<small>core services</small></div><div>TV · Web · Social<small>made for every screen</small></div></div>
+</div>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow r">Services</div><h2 class="r">What I can make for you</h2>
+<div class="grid">
+<div class="card r"><span class="num">01</span><h3>Professional Video Editing</h3><p>Clean, well-paced edits for promos, interviews, events and online content.</p></div>
+<div class="card r"><span class="num">02</span><h3>Motion Graphics and Animation</h3><p>Animated titles, explainers and 2D animation that make ideas easy to follow.</p></div>
+<div class="card r"><span class="num">03</span><h3>Graphic Design</h3><p>Posters, campaign visuals and layouts with strong hierarchy and clear messaging.</p></div>
+<div class="card r"><span class="num">04</span><h3>Social Media Content</h3><p>Short, scroll-stopping videos and graphics sized for each platform.</p></div>
+<div class="card r"><span class="num">05</span><h3>Broadcast Graphics</h3><p>Lower thirds, news layouts and on-air visuals built with a technical director’s eye.</p></div>
+<div class="card r"><span class="num">06</span><h3>Visual Storytelling</h3><p>Every project starts with the story, so the visuals always have a purpose.</p></div>
+</div>
+<p class="r" style="color:var(--mute);margin-top:26px">Pricing: contact for a quote.</p>
+</div></section>
+
+<section id="work" class="alt work"><div class="wrap">
+<div class="eyebrow r">Selected work</div><h2 class="r">Projects and experience</h2>
+<div class="grid">
+<div class="card r"><div class="thumb"><img src="lowerthirds.jpg" alt="Broadcast lower third graphic" loading="lazy"></div><span class="num">01</span><h3>Broadcast Graphics and Lower Thirds</h3><p>Visual elements designed for news presentation and broadcasting.</p></div>
+<div class="card r"><div class="thumb"><img src="animation.jpg" alt="Animated crime board with news clippings" loading="lazy"></div><span class="num">02</span><h3>Multimedia Animation Projects</h3><p>Animated visual content for educational and informational presentations.</p></div>
+<div class="card r"><div class="thumb"><img src="fynews.jpg" alt="FY News Eye broadcast logo" loading="lazy"></div><span class="num">03</span><h3>TV Broadcasting: FY News Eye</h3><p>Technical director for a campus broadcasting team, handling technical production and visual presentation.</p></div>
+<div class="card r"><div class="thumb"><img src="scitech.jpg" alt="Science and technology writing tips graphic" loading="lazy"></div><span class="num">04</span><h3>Campus Journalism: SciTech</h3><p>Visual and editorial content focused on science and technology.</p></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap split">
+<div class="r"><div class="eyebrow">About</div><h2>Creativity, precision and storytelling</h2>
+<p>I’m a multimedia editor and student journalist with experience in TV broadcasting, technical direction and graphic design. I’ve spent two years developing my skills in journalism, visual communication and multimedia production.</p>
+<p>My experience as a technical director in campus broadcasting has helped me develop skills in editing, coordinating production elements and delivering engaging visual content.</p></div>
+<div class="r"><div class="eyebrow">Who I work with</div>
+<ul class="chips"><li>Small businesses and startups</li><li>Organizations and schools</li><li>Individuals</li><li>Brands growing their online presence</li></ul></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap split">
+<div class="r"><div class="eyebrow">Contact</div><h2>Let’s make something great</h2>
+<p>Tell me about your project and I’ll reply with a quote.</p>
+<div class="links">
+<a href="mailto:adrian.multimedia240k@gmail.com"><span>Email</span><span>adrian.multimedia240k@gmail.com</span></a>
+<a href="https://www.instagram.com/adrian320k/" target="_blank" rel="noopener"><span>Instagram</span><span>@adrian320k</span></a>
+<a href="https://web.facebook.com/adrian.laurence.duo.2024" target="_blank" rel="noopener"><span>Facebook</span><span>Adrian</span></a>
+</div></div>
+<form id="f" class="r">
+<input id="n" placeholder="Your name" required>
+<input id="e" type="email" placeholder="Your email" required>
+<textarea id="m" placeholder="What do you need?" required></textarea>
+<button class="btn p" type="submit">Send message</button>
+<p id="ok"></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Adrian's Multimedia Services</div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var n=document.getElementById('n').value,e=document.getElementById('e').value,m=document.getElementById('m').value;
+  var body=encodeURIComponent(m+'\n\nFrom: '+n+' ('+e+')');
+  document.getElementById('ok').textContent='Opening your email app. If nothing opens, email adrian.multimedia240k@gmail.com directly.';
+  window.location.href='mailto:adrian.multimedia240k@gmail.com?subject='+encodeURIComponent('Project inquiry from '+n)+'&body='+body;
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.r').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
